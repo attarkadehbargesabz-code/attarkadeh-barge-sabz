@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102c20">
+<title>عطارکده برگ سبز | طبیعت، سلامتی و زندگی</title>
+<meta name="description" content="عطارکده برگ سبز؛ معرفی محصولات گیاهی، گیاهان دارویی، دانشنامه طبیعت و سبک زندگی سالم.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --dark:#102c20;
+  --green:#245c3e;
+  --light:#e9f0e8;
+  --gold:#c7a45b;
+  --cream:#faf9f3;
+  --text:#26362b;
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+
+body {
+  font-family:'Vazirmatn',sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.9;
+}
+
+a { text-decoration:none; color:inherit; }
+
+header {
+  background:var(--dark);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.logo {
+  font-size:22px;
+  font-weight:800;
+  color:#e4d3a2;
+}
+
+nav { display:flex; gap:22px; flex-wrap:wrap; }
+nav a { font-size:13px; color:#eee; }
+nav a:hover { color:var(--gold); }
+
+.hero {
+  min-height:520px;
+  padding:80px 8%;
+  display:flex;
+  align-items:center;
+  background:
+  linear-gradient(90deg,rgba(10,35,23,.88),rgba(10,35,23,.55)),
+  url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600');
+  background-size:cover;
+  background-position:center;
+  color:white;
+}
+
+.hero-content { max-width:650px; }
+
+.hero h1 {
+  font-size:clamp(32px,5vw,55px);
+  line-height:1.5;
+  margin-bottom:18px;
+}
+
+.hero h1 span { color:#e3c77f; }
+
+.hero p {
+  color:#e5e9e3;
+  font-size:16px;
+  margin-bottom:28px;
+}
+
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:#172a1e;
+  padding:11px 25px;
+  border-radius:7px;
+  font-weight:700;
+  margin:5px;
+  transition:.3s;
+}
+
+.btn:hover { transform:translateY(-3px); }
+
+.btn-outline {
+  background:transparent;
+  border:1px solid white;
+  color:white;
+}
+
+section { padding:75px 7%; }
+
+.section-title {
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.section-title h2 {
+  color:var(--dark);
+  font-size:30px;
+}
+
+.section-title p {
+  color:#777;
+  font-size:14px;
+  margin-top:8px;
+}
+
+.about {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:center;
+}
+
+.about img {
+  width:100%;
+  border-radius:15px;
+  min-height:300px;
+  object-fit:cover;
+}
+
+.about h2 {
+  font-size:30px;
+  color:var(--green);
+  margin-bottom:15px;
+}
+
+.about p { color:#68736b; }
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.card {
+  background:white;
+  border-radius:13px;
+  overflow:hidden;
+  box-shadow:0 5px 25px #0000000c;
+  transition:.3s;
+}
+
+.card:hover { transform:translateY(-6px); }
+
+.card img {
+  width:100%;
+  height:205px;
+  object-fit:cover;
+}
+
+.card-body { padding:20px; }
+
+.card h3 {
+  color:var(--green);
+  margin-bottom:8px;
+  font-size:18px;
+}
+
+.card p {
+  color:#777;
+  font-size:13px;
+}
+
+.soft { background:var(--light); }
+
+.knowledge {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+}
+
+.knowledge h2 {
+  font-size:30px;
+  color:#e3c77f;
+  margin-bottom:15px;
+}
+
+.knowledge p {
+  max-width:650px;
+  margin:0 auto 25px;
+  color:#e1e9e1;
+}
+
+.contact {
+  text-align:center;
+}
+
+.contact h2 {
+  color:var(--green);
+  margin-bottom:15px;
+}
+
+.contact p {
+  color:#777;
+  margin-bottom:20px;
+}
+
+footer {
+  background:#0b2117;
+  color:#ddd;
+  text-align:center;
+  padding:35px 15px;
+  font-size:13px;
+}
+
+footer strong { color:#e3c77f; }
+
+@media(max-width:750px) {
+  header { justify-content:center; }
+  nav { justify-content:center; gap:13px; }
+  .hero { min-height:440px; padding:55px 7%; }
+  .about { grid-template-columns:1fr; }
+  .cards { grid-template-columns:1fr; }
+  section { padding:55px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌿 عطارکده برگ سبز</div>
+  <nav>
+    <a href="#home">خانه</a>
+    <a href="#about">درباره ما</a>
+    <a href="#products">محصولات</a>
+    <a href="#knowledge">دانشنامه</a>
+    <a href="#contact">ارتباط با ما</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>بازگشت به طبیعت،<br><span>زندگی به سبک سلامتی</span></h1>
+    <p>
+      به دنیای عطارکده برگ سبز خوش آمدید؛
+      همراه شما در شناخت گیاهان، طبیعت،
+      محصولات گیاهی و سبک زندگی سالم.
+    </p>
+    <a class="btn" href="#products">آشنایی با محصولات</a>
+    <a class="btn btn-outline" href="#about">درباره ما</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="about">
+    <div>
+      <h2>داستان برگ سبز 🌱</h2>
+      <p>
+        عطارکده برگ سبز با عشق به طبیعت و دنیای گیاهان،
+        فضایی برای آشنایی با محصولات گیاهی، خواص علمی
+        گیاهان و سبک زندگی آگاهانه ایجاد کرده است.
+        هدف ما ارائه اطلاعات مفید، معرفی محصولات
+        و ارتباط مستقیم با علاقه‌مندان طبیعت است.
+      </p>
+      <a class="btn" href="#contact">با ما همراه شوید</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=900" alt="گیاهان سبز">
+  </div>
+</section>
+
+<section class="soft" id="products">
+  <div class="section-title">
+    <h2>دنیای محصولات گیاهی</h2>
+    <p>با دنیای متنوع طبیعت بیشتر آشنا شوید.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=700" alt="گیاهان دارویی">
+      <div class="card-body">
+        <h3>گیاهان دارویی</h3>
+        <p>معرفی گیاهان دارویی و کاربردهای سنتی و علمی آن‌ها.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700" alt="محصولات طبیعی">
+      <div class="card-body">
+        <h3>محصولات طبیعی</h3>
+        <p>آشنایی با محصولات طبیعی و فرآورده‌های گیاهی.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=700" alt="زیبایی طبیعی">
+      <div class="card-body">
+        <h3>زیبایی و مراقبت</h3>
+        <p>آشنایی با مراقبت طبیعی از پوست و مو.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="knowledge">
+  <div class="knowledge">
+    <h2>دانشنامه برگ سبز</h2>
+    <p>
+      اینجا دنیای شگفت‌انگیز گیاهان، طبیعت،
+      تغذیه، زیبایی، سلامت و طب سنتی را کشف کنید.
+      دانش بیشتر، انتخاب آگاهانه‌تر.
+    </p>
+    <a class="btn" href="#contact">به‌زودی با مقالات بیشتر</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>با عطارکده برگ سبز در ارتباط باشید</h2>
+  <p>برای آشنایی بیشتر با فعالیت‌ها و محصولات ما همراه شوید.</p>
+  <a class="btn" href="https://www.tiktok.com/@attarkadeh.barge.sabz" target="_blank">صفحه تیک‌تاک</a>
+  <a class="btn" href="https://t.me/attarkadeh_barge_sabz" target="_blank">کانال تلگرام</a>
+</section>
+
+</main>
+
+<footer>
+  <strong>عطارکده برگ سبز</strong>
+  <p>طبیعت، آگاهی و زندگی بهتر 🌿</p>
+  <p>© تمامی حقوق این وب‌سایت محفوظ است.</p>
+  <p>مطالب آموزشی جایگزین تشخیص و درمان پزشکی نیستند.</p>
+</footer>
+
+</body>
+</html>
