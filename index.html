@@ -1,605 +1,267 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
-<meta name="description" content="عطارکده برگ سبز؛ دنیای گیاهان دارویی، طبیعت، زیبایی و زندگی سالم">
-<title>عطارکده برگ سبز | Attarkadeh Barge Sabz</title>
-
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-
-:root{
---black:#080808;
---dark:#111111;
---gold:#c9a45c;
---gold-light:#e8d09a;
---white:#f7f4ed;
---gray:#aaa49a;
-}
-
-html{scroll-behavior:smooth}
-
-body{
-background:var(--black);
-color:var(--white);
-font-family:Tahoma,Arial,sans-serif;
-line-height:2;
-}
-
-a{text-decoration:none;color:inherit}
-
-.container{
-width:90%;
-max-width:1180px;
-margin:auto;
-}
-
-header{
-background:#080808;
-border-bottom:1px solid #8e713b55;
-padding:20px 0;
-}
-
-.nav{
-display:flex;
-align-items:center;
-justify-content:space-between;
-flex-wrap:wrap;
-gap:18px;
-}
-
-.logo{
-color:var(--gold);
-font-family:Georgia,serif;
-font-size:25px;
-font-weight:bold;
-letter-spacing:1px;
-}
-
-.logo span{
-display:block;
-font-family:Tahoma,Arial,sans-serif;
-font-size:13px;
-color:white;
-letter-spacing:2px;
-}
-
-.menu{
-display:flex;
-gap:23px;
-flex-wrap:wrap;
-font-size:13px;
-}
-
-.menu a{
-transition:.3s;
-}
-
-.menu a:hover{
-color:var(--gold);
-}
-
-.hero{
-min-height:590px;
-display:flex;
-align-items:center;
-text-align:center;
-background:
-linear-gradient(#00000085,#000000a8),
-url("IMG_20261209_192836_553.jpg") center/cover no-repeat;
-border-bottom:1px solid #c9a45c55;
-}
-
-.hero-content{
-max-width:800px;
-margin:auto;
-padding:80px 15px;
-}
-
-.english-title{
-color:var(--gold-light);
-font-family:Georgia,serif;
-font-size:15px;
-letter-spacing:5px;
-margin-bottom:20px;
-}
-
-.hero h1{
-font-size:clamp(35px,6vw,65px);
-line-height:1.8;
-color:white;
-}
-
-.hero h1 span{
-color:var(--gold);
-}
-
-.hero p{
-color:#e1ddd5;
-margin:20px auto 30px;
-font-size:16px;
-max-width:650px;
-}
-
-.btn{
-display:inline-block;
-background:linear-gradient(135deg,#e4cb91,#ae843d);
-color:#111;
-padding:11px 30px;
-border-radius:3px;
-font-weight:bold;
-transition:.3s;
-}
-
-.btn:hover{
-background:#fff0c8;
-transform:translateY(-3px);
-}
-
-section{
-padding:85px 0;
-}
-
-.section-title{
-text-align:center;
-margin-bottom:45px;
-}
-
-.section-title span{
-color:var(--gold);
-font-family:Georgia,serif;
-font-size:13px;
-letter-spacing:3px;
-}
-
-.section-title h2{
-font-size:30px;
-color:var(--gold-light);
-margin-top:8px;
-}
-
-.section-title p{
-color:var(--gray);
-font-size:13px;
-margin-top:8px;
-}
-
-.about{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:45px;
-align-items:center;
-}
-
-.about img{
-width:100%;
-height:380px;
-object-fit:cover;
-border:1px solid #c9a45c77;
-}
-
-.about h2{
-font-size:28px;
-color:var(--gold);
-margin-bottom:18px;
-}
-
-.about p{
-color:#c3bdb3;
-font-size:14px;
-}
-
-.categories{
-background:#101010;
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:24px;
-}
-
-.card{
-background:#171717;
-border:1px solid #b18b4c44;
-transition:.35s;
-overflow:hidden;
-}
-
-.card:hover{
-transform:translateY(-7px);
-border-color:var(--gold);
-}
-
-.card img{
-width:100%;
-height:225px;
-object-fit:cover;
-display:block;
-}
-
-.card-content{
-padding:22px;
-text-align:center;
-}
-
-.card h3{
-color:var(--gold-light);
-font-size:18px;
-margin-bottom:8px;
-}
-
-.card p{
-color:#aaa;
-font-size:13px;
-}
-
-.card a{
-display:inline-block;
-color:var(--gold);
-font-size:12px;
-margin-top:12px;
-}
-
-.story{
-background:#080808;
-}
-
-.story-layout{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:40px;
-align-items:center;
-}
-
-.story h2{
-color:var(--gold);
-font-size:30px;
-margin-bottom:18px;
-}
-
-.story p{
-color:#c3bdb3;
-font-size:14px;
-}
-
-.story img{
-width:100%;
-height:370px;
-object-fit:cover;
-border:1px solid var(--gold);
-}
-
-.podcast{
-background:#151515;
-text-align:center;
-}
-
-.podcast-box{
-max-width:800px;
-margin:auto;
-padding:40px 25px;
-border:1px solid #c9a45c77;
-background:#0b0b0b;
-}
-
-.podcast-box h2{
-color:var(--gold-light);
-font-size:28px;
-margin-bottom:15px;
-}
-
-.podcast-box p{
-color:#aaa;
-font-size:14px;
-margin-bottom:22px;
-}
-
-.contact{
-text-align:center;
-background:#080808;
-}
-
-.contact p{
-color:#aaa;
-margin:15px 0 25px;
-}
-
-.social{
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:15px;
-}
-
-.social a{
-border:1px solid var(--gold);
-padding:10px 25px;
-color:var(--gold-light);
-transition:.3s;
-}
-
-.social a:hover{
-background:var(--gold);
-color:#111;
-}
-
-footer{
-background:#050505;
-border-top:1px solid #c9a45c66;
-text-align:center;
-padding:30px 15px;
-color:#aaa;
-font-size:12px;
-}
-
-footer strong{
-color:var(--gold);
-}
-
-@media(max-width:750px){
-.nav{justify-content:center}
-.menu{justify-content:center;gap:13px}
-.hero{min-height:490px}
-.about,.story-layout{grid-template-columns:1fr}
-.grid{grid-template-columns:1fr}
-section{padding:60px 0}
-.about img,.story img{height:280px}
-.logo{text-align:center}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="عطارکده برگ سبز؛ دانشنامه گیاهان دارویی، سلامت، تغذیه، زیبایی و پادکست‌های آموزشی.">
+  <title>عطارکده برگ سبز | دانش طبیعت و زندگی</title>
+  <style>
+    :root{--bg:#090909;--panel:#11110f;--gold:#c8a96a;--gold2:#e4cf9c;--text:#f4f0e8;--muted:#aaa49a;--line:rgba(200,169,106,.22);--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}.wrap{width:min(92%,var(--max));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,8,8,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;flex-direction:column;line-height:1.35}.brand-en{font-family:Georgia,serif;letter-spacing:2px;color:var(--gold2);font-size:clamp(20px,3vw,27px);font-weight:bold;direction:ltr}.brand-fa{font-size:12px;color:#e8dfce;letter-spacing:1px}
+    .links{display:flex;gap:24px;align-items:center;font-size:13px;color:#ddd}.links a{transition:.2s}.links a:hover{color:var(--gold2)}
+    .nav-cta,.btn{border:1px solid var(--gold);padding:10px 18px;border-radius:2px;color:#17130b;background:linear-gradient(135deg,var(--gold2),#b28b4d);font-weight:bold;font-size:13px;display:inline-block}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 12px;font-size:20px}
+    .hero{min-height:670px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.28)),linear-gradient(0deg,#090909 0%,transparent 25%),url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:20px;border:1px solid rgba(228,207,156,.22);pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:680px;padding:90px 0}
+    .eyebrow{color:var(--gold2);letter-spacing:4px;font:12px Georgia,serif;direction:ltr;display:block;margin-bottom:22px}
+    h1{font-size:clamp(36px,6vw,68px);line-height:1.45;margin:0 0 16px;font-weight:500}.hero h1 span{color:var(--gold2)}
+    .hero p{color:#e2ddd2;font-size:16px;max-width:560px;margin:0 0 30px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{border:1px solid rgba(228,207,156,.7);padding:10px 18px;color:var(--gold2);font-size:13px}
+    .section{padding:90px 0}.section-head{text-align:center;margin:0 auto 42px;max-width:700px}.kicker{color:var(--gold);font:12px Georgia,serif;letter-spacing:4px;direction:ltr;display:block}.section h2{font-size:clamp(26px,4vw,39px);font-weight:500;margin:10px 0;color:var(--gold2)}.section-head p{color:var(--muted);font-size:14px;margin:0}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.intro-photo{min-height:390px;background:url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid var(--line);position:relative}.intro-photo:after{content:"";position:absolute;inset:14px;border:1px solid rgba(228,207,156,.45)}
+    .intro-copy h2{text-align:right}.intro-copy p{color:#bdb7ad;font-size:15px}.gold-line{width:70px;height:1px;background:var(--gold);margin:18px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:linear-gradient(160deg,#171713,#0d0d0c);border:1px solid var(--line);overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:var(--gold)}.card-img{height:210px;background-size:cover;background-position:center;filter:saturate(.8)}.card-body{padding:22px}.card small{color:var(--gold);font-size:11px}.card h3{margin:8px 0;color:var(--gold2);font-size:19px;font-weight:500}.card p{color:var(--muted);font-size:13px;margin:0 0 12px}.more{font-size:12px;color:var(--gold2)}
+    .dark-band{background:#10100e;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .podcast{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.podcast-art{min-height:320px;background:linear-gradient(0deg,rgba(0,0,0,.4),rgba(0,0,0,.1)),url('https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid var(--line)}
+    .podcast h2{text-align:right}.podcast p{color:var(--muted)}
+    .pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);padding:7px 13px;color:#d8c69f;font-size:12px}
+    .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.article{padding:25px;border:1px solid var(--line);background:#10100e}.article .num{font:30px Georgia,serif;color:var(--gold);opacity:.8}.article h3{font-weight:500;color:var(--gold2);margin:8px 0}.article p{font-size:13px;color:var(--muted)}
+    .newsletter{background:linear-gradient(110deg,#17150f,#0c0c0b);border:1px solid var(--line);padding:42px;text-align:center}.newsletter p{color:var(--muted);font-size:14px}
+    footer{padding:55px 0 25px;border-top:1px solid var(--line);background:#070707}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footer-grid h3{color:var(--gold2);font-size:16px;font-weight:500}.footer-grid p,.footer-grid a{color:var(--muted);font-size:13px}.footer-links{display:grid;gap:7px}.copyright{border-top:1px solid var(--line);margin-top:35px;padding-top:18px;text-align:center;color:#777;font-size:11px}
+    @media(max-width:800px){.links{display:none;position:absolute;top:81px;right:0;left:0;background:#0b0b0a;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:12px}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:610px;background-position:58% center}.hero-content{padding:75px 0}.intro-grid,.podcast{grid-template-columns:1fr}.intro-photo{min-height:270px;order:2}.cards,.articles{grid-template-columns:1fr}.section{padding:65px 0}.footer-grid{grid-template-columns:1fr;gap:18px}.newsletter{padding:30px 20px}}
+    @media(min-width:801px) and (max-width:1050px){.links{gap:12px;font-size:12px}.cards,.articles{gap:12px}}
+  </style>
 </head>
-
 <body>
-
+<div class="topline"></div>
 <header>
-<div class="container nav">
-
-<div class="logo">
-ATTARKADEH
-<span>عطارکده برگ سبز</span>
-</div>
-
-<nav class="menu">
-<a href="#home">خانه</a>
-<a href="#about">درباره ما</a>
-<a href="#products">محصولات</a>
-<a href="#story">داستان ما</a>
-<a href="#knowledge">دانشنامه</a>
-<a href="#podcast">پادکست</a>
-<a href="#contact">ارتباط</a>
-</nav>
-
-</div>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="عطارکده برگ سبز">
+      <span class="brand-en">ATTARKADEH</span><span class="brand-fa">عطارکده برگ سبز</span>
+    </a>
+    <nav class="links" id="navlinks">
+      <a href="#home">خانه</a><a href="#about">درباره ما</a><a href="#encyclopedia">دانشنامه</a><a href="#podcast">پادکست</a><a href="#magazine">مجله سلامت</a><a href="#contact">ارتباط</a>
+    </nav>
+    <a class="nav-cta" href="#encyclopedia">ورود به دانشنامه</a>
+    <button class="menu" id="menuBtn" aria-label="باز کردن منو">☰</button>
+  </div>
 </header>
 
 <main>
-
 <section class="hero" id="home">
-<div class="container hero-content">
-
-<div class="english-title">ATTARKADEH BARGE SABZ</div>
-
-<h1>
-طبیعت در قلب زندگی،
-<br>
-<span>زیبایی در اصالت</span>
-</h1>
-
-<p>
-به دنیای عطارکده برگ سبز خوش آمدید؛
-جایی برای کشف زیبایی طبیعت، شناخت گیاهان،
-محصولات طبیعی و سبک زندگی آگاهانه.
-</p>
-
-<a href="#about" class="btn">کشف دنیای برگ سبز</a>
-
-</div>
+  <div class="wrap hero-content">
+    <span class="eyebrow">ATTARKADEH BARGE SABZ</span>
+    <h1>طبیعت در قلب <span>زندگی</span></h1>
+    <p>روایتی تازه از دنیای گیاهان، تندرستی و سبک زندگی آگاهانه؛ جایی برای شناخت بهتر طبیعت و انتخاب‌های سالم‌تر.</p>
+    <div class="hero-actions"><a class="btn" href="#encyclopedia">کشف دنیای برگ سبز</a><a class="btn-outline" href="#about">آشنایی با عطارکده</a></div>
+  </div>
 </section>
 
-<section id="about">
-<div class="container about">
-
-<div>
-<div class="english-title">OUR PHILOSOPHY</div>
-<h2>دنیای متفاوت برگ سبز</h2>
-
-<p>
-عطارکده برگ سبز، تلفیقی از اصالت طبیعت
-و نگاه امروزی به زندگی است.
-<br><br>
-اینجا درباره گیاهان دارویی، زیبایی طبیعی،
-تغذیه، محصولات گیاهی و سبک زندگی سالم
-مطالب ارزشمند و کاربردی ارائه می‌کنیم.
-<br><br>
-هدف ما آگاهی‌بخشی، معرفی دنیای شگفت‌انگیز
-طبیعت و ایجاد تجربه‌ای متفاوت برای مخاطبان است.
-</p>
-</div>
-
-<img src="IMG_20261209_192836_553.jpg" alt="عطارکده برگ سبز">
-
-</div>
+<section class="section" id="about">
+  <div class="wrap intro-grid">
+    <div class="intro-copy">
+      <span class="kicker">OUR PHILOSOPHY</span>
+      <h2>دانایی از دل طبیعت</h2><div class="gold-line"></div>
+      <p>عطارکده برگ سبز، فضایی برای آشنایی ساده و کاربردی با دنیای گیاهان دارویی، تغذیه، زیبایی و سبک زندگی سالم است.</p>
+      <p>ما تلاش می‌کنیم میان تجربه‌های ارزشمند طبیعت و دانش روز پلی آگاهانه بسازیم؛ با محتوایی روشن، قابل‌فهم و مسئولانه.</p>
+      <p>هدف ما تشویق به پرسشگری، شناخت بهتر و انتخاب آگاهانه است؛ نه جایگزین‌کردن توصیه‌های تخصصی پزشکی.</p>
+      <a class="more" href="#contact">بیشتر درباره ما ←</a>
+    </div>
+    <div class="intro-photo" role="img" aria-label="برگ‌های سبز در طبیعت"></div>
+  </div>
 </section>
 
-<section class="categories" id="products">
-
-<div class="container">
-
-<div class="section-title">
-<span>EXPLORE OUR WORLD</span>
-<h2>دنیای برگ سبز</h2>
-<p>طبیعت را از دریچه‌ای متفاوت بشناسید</p>
-</div>
-
-<div class="grid">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=900" alt="گیاهان دارویی">
-<div class="card-content">
-<h3>گیاهان دارویی</h3>
-<p>شناخت گیاهان و خواص و کاربردهای سنتی آن‌ها</p>
-<a href="#knowledge">بیشتر بدانید ←</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=900" alt="محصولات طبیعی">
-<div class="card-content">
-<h3>محصولات طبیعی</h3>
-<p>معرفی فرآورده‌های گیاهی و طبیعی</p>
-<a href="#knowledge">بیشتر بدانید ←</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=900" alt="زیبایی طبیعی">
-<div class="card-content">
-<h3>زیبایی و مراقبت</h3>
-<p>دنیای مراقبت از پوست، مو و زیبایی</p>
-<a href="#knowledge">بیشتر بدانید ←</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900" alt="تغذیه سالم">
-<div class="card-content">
-<h3>تغذیه سالم</h3>
-<p>دانستنی‌های تغذیه و انتخاب‌های آگاهانه</p>
-<a href="#knowledge">بیشتر بدانید ←</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=900" alt="طبیعت">
-<div class="card-content">
-<h3>دنیای طبیعت</h3>
-<p>شگفتی‌های گیاهان و دنیای سبز طبیعت</p>
-<a href="#knowledge">بیشتر بدانید ←</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=900" alt="سبک زندگی سالم">
-<div class="card-content">
-<h3>سبک زندگی سالم</h3>
-<p>ایده‌هایی برای زندگی آگاهانه و متعادل</p>
-<a href="#knowledge">بیشتر بدانید ←</a>
-</div>
-</div>
-
-</div>
-</div>
+<section class="section dark-band" id="encyclopedia">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">HERBAL ENCYCLOPEDIA</span><h2>دانشنامه گیاهان دارویی</h2><p>با گیاهان شناخته‌شده، ویژگی‌ها، کاربردهای سنتی و نکات احتیاطی آن‌ها آشنا شوید.</p></div>
+    <div class="cards">
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>گیاهان دارویی</small><h3>زنجبیل</h3><p>نگاهی به پیشینه، ترکیبات شناخته‌شده و موارد احتیاط در مصرف زنجبیل.</p><a class="more" href="#contact">مطالعه به‌زودی ←</a></div></article>
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1599909533730-f9d5b6b5b3e4?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>گیاهان معطر</small><h3>نعناع</h3><p>آشنایی با گونه‌های نعناع و تفاوت گیاه با فرآورده‌های اسانسی آن.</p><a class="more" href="#contact">مطالعه به‌زودی ←</a></div></article>
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>آشنایی با طبیعت</small><h3>بابونه</h3><p>شناخت بابونه، کاربردهای رایج و نکاتی که پیش از استفاده باید بدانیم.</p><a class="more" href="#contact">مطالعه به‌زودی ←</a></div></article>
+    </div>
+  </div>
 </section>
 
-<section class="story" id="story">
-<div class="container story-layout">
-
-<div>
-<div class="english-title">OUR STORY</div>
-<h2>داستان برگ سبز</h2>
-<p>
-هر برگ، داستانی از زندگی دارد.
-<br><br>
-برگ سبز از عشق به طبیعت و علاقه به
-شناخت دنیای شگفت‌انگیز گیاهان شکل گرفته است.
-<br><br>
-ما باور داریم آگاهی، زیبایی و طبیعت
-می‌توانند در کنار هم تجربه‌ای ارزشمند بسازند.
-<br><br>
-این تازه آغاز داستان ماست...
-</p>
-</div>
-
-<img src="IMG_20261209_192836_553.jpg" alt="داستان عطارکده برگ سبز">
-
-</div>
+<section class="section" id="podcast">
+  <div class="wrap podcast">
+    <div><span class="kicker">BARGE SABZ PODCAST</span><h2>پادکست برگ سبز</h2><p>داستان‌ها، گفت‌وگوها و روایت‌های شنیدنی درباره طبیعت، گیاهان دارویی، تغذیه و زندگی سالم؛ با زبانی ساده و نگاهی کنجکاو.</p><div class="pill-row"><span class="pill">روایت مستند</span><span class="pill">پرسش و پاسخ</span><span class="pill">افسانه یا واقعیت؟</span><span class="pill">راهنمای کاربردی</span></div><p><a class="btn" href="https://t.me/attarkadeh_barge_sabz" target="_blank" rel="noopener">دنبال‌کردن در تلگرام</a></p></div>
+    <div class="podcast-art" role="img" aria-label="فضای آرام برای شنیدن پادکست"></div>
+  </div>
 </section>
 
-<section class="knowledge" id="knowledge">
-<div class="container">
-
-<div class="section-title">
-<span>GREEN KNOWLEDGE</span>
-<h2>دانشنامه برگ سبز</h2>
-<p>دانستنی‌های طبیعت، گیاهان و زندگی سالم</p>
-</div>
-
-<div class="grid">
-
-<div class="card">
-<div class="card-content">
-<h3>گیاه‌شناسی</h3>
-<p>آشنایی با دنیای شگفت‌انگیز گیاهان</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<h3>طب سنتی و دانش نوین</h3>
-<p>بررسی آگاهانه باورها و یافته‌های علمی</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<h3>رازهای طبیعت</h3>
-<p>داستان‌ها و دانستنی‌های جذاب طبیعت</p>
-</div>
-</div>
-
-</div>
-</div>
+<section class="section dark-band" id="magazine">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">GREEN LEAF JOURNAL</span><h2>مجله سلامت و سبک زندگی</h2><p>مطالبی برای انتخاب آگاهانه‌تر در زندگی روزمره.</p></div>
+    <div class="articles">
+      <article class="article"><span class="num">01</span><h3>تغذیه و تندرستی</h3><p>اصول تغذیه متعادل، شناخت مواد غذایی و عادت‌های مفید روزانه.</p></article>
+      <article class="article"><span class="num">02</span><h3>زیبایی و مراقبت</h3><p>نگاهی آگاهانه به مراقبت از پوست و مو و شناخت ترکیبات طبیعی.</p></article>
+      <article class="article"><span class="num">03</span><h3>زندگی آگاهانه</h3><p>ایده‌هایی ساده برای ارتباط بیشتر با طبیعت و سبک زندگی متعادل.</p></article>
+    </div>
+  </div>
 </section>
 
-<section class="podcast" id="podcast">
-<div class="container">
-<div class="podcast-box">
-
-<div class="english-title">BARGE SABZ PODCAST</div>
-
-<h2>پادکست برگ سبز</h2>
-
-<p>
-روایت‌هایی شنیدنی از گیاهان دارویی،
-طبیعت، زیبایی و رازهای زندگی سالم.
-<br>
-دانش را بشنوید، طبیعت را بهتر بشناسید.
-</p>
-
-<a href="#contact" class="btn">همراه ما باشید</a>
-
-</div>
-</div>
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="newsletter"><span class="kicker">STAY CONNECTED</span><h2>همراه خانواده برگ سبز باشید</h2><p>برای دنبال‌کردن تازه‌ترین مطالب و محتوای عطارکده، ما را در شبکه‌های اجتماعی همراهی کنید.</p><div class="hero-actions" style="justify-content:center"><a class="btn" href="https://t.me/attarkadeh_barge_sabz" target="_blank" rel="noopener">کانال تلگرام</a><a class="btn-outline" href="https://www.tiktok.com/@attarkadeh.barge.sabz" target="_blank" rel="noopener">تیک‌تاک عطارکده</a></div></div>
+  </div>
 </section>
-
-<section class="contact" id="contact">
-<div class="container">
-
-<div class="section-title">
-<span>STAY CONNECTED</span>
-<h2>همراه برگ سبز باشید</h2>
-<p>با ما در شبکه‌های اجتماعی همراه شوید</p>
-</div>
-
-<div class="social">
-<a href="https://www.tiktok.com/@attarkadeh.barge.sabz" target="_blank">TikTok</a>
-<a href="https://t.me/attarkadeh_barge_sabz" target="_blank">Telegram</a>
-</div>
-
-</div>
-</section>
-
 </main>
 
 <footer>
-<p><strong>ATTARKADEH BARGE SABZ</strong></p>
-<p>عطارکده برگ سبز | طبیعت، اصالت و آگاهی</p>
-<p>© تمامی حقوق محفوظ است.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><a class="brand" href="#home"><span class="brand-en">ATTARKADEH</span><span class="brand-fa">عطارکده برگ سبز</span></a><p>دانش طبیعت، تندرستی و زندگی آگاهانه.</p></div>
+      <div><h3>دسترسی سریع</h3><div class="footer-links"><a href="#about">درباره ما</a><a href="#encyclopedia">دانشنامه</a><a href="#podcast">پادکست</a><a href="#magazine">مجله سلامت</a></div></div>
+      <div><h3>شبکه‌های اجتماعی</h3><div class="footer-links"><a href="https://t.me/attarkadeh_barge_sabz" target="_blank" rel="noopener">تلگرام</a><a href="https://www.tiktok.com/@attarkadeh.barge.sabz" target="_blank" rel="noopener">تیک‌تاک</a></div></div>
+    </div>
+    <div class="copyright">© عطارکده برگ سبز — محتوای آموزشی جایگزین تشخیص و درمان پزشکی نیست.</div>
+  </div>
 </footer>
-
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
 </body>
-</html>
+                                                                                                                                                                                                                                                                                                                                                                                                       </html><!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="عطارکده برگ سبز؛ دانشنامه گیاهان دارویی، سلامت، تغذیه، زیبایی و پادکست‌های آموزشی.">
+  <title>عطارکده برگ سبز | دانش طبیعت و زندگی</title>
+  <style>
+    :root{--bg:#090909;--panel:#11110f;--gold:#c8a96a;--gold2:#e4cf9c;--text:#f4f0e8;--muted:#aaa49a;--line:rgba(200,169,106,.22);--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}.wrap{width:min(92%,var(--max));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,8,8,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;flex-direction:column;line-height:1.35}.brand-en{font-family:Georgia,serif;letter-spacing:2px;color:var(--gold2);font-size:clamp(20px,3vw,27px);font-weight:bold;direction:ltr}.brand-fa{font-size:12px;color:#e8dfce;letter-spacing:1px}
+    .links{display:flex;gap:24px;align-items:center;font-size:13px;color:#ddd}.links a{transition:.2s}.links a:hover{color:var(--gold2)}
+    .nav-cta,.btn{border:1px solid var(--gold);padding:10px 18px;border-radius:2px;color:#17130b;background:linear-gradient(135deg,var(--gold2),#b28b4d);font-weight:bold;font-size:13px;display:inline-block}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 12px;font-size:20px}
+    .hero{min-height:670px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.28)),linear-gradient(0deg,#090909 0%,transparent 25%),url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:20px;border:1px solid rgba(228,207,156,.22);pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:680px;padding:90px 0}
+    .eyebrow{color:var(--gold2);letter-spacing:4px;font:12px Georgia,serif;direction:ltr;display:block;margin-bottom:22px}
+    h1{font-size:clamp(36px,6vw,68px);line-height:1.45;margin:0 0 16px;font-weight:500}.hero h1 span{color:var(--gold2)}
+    .hero p{color:#e2ddd2;font-size:16px;max-width:560px;margin:0 0 30px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{border:1px solid rgba(228,207,156,.7);padding:10px 18px;color:var(--gold2);font-size:13px}
+    .section{padding:90px 0}.section-head{text-align:center;margin:0 auto 42px;max-width:700px}.kicker{color:var(--gold);font:12px Georgia,serif;letter-spacing:4px;direction:ltr;display:block}.section h2{font-size:clamp(26px,4vw,39px);font-weight:500;margin:10px 0;color:var(--gold2)}.section-head p{color:var(--muted);font-size:14px;margin:0}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.intro-photo{min-height:390px;background:url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid var(--line);position:relative}.intro-photo:after{content:"";position:absolute;inset:14px;border:1px solid rgba(228,207,156,.45)}
+    .intro-copy h2{text-align:right}.intro-copy p{color:#bdb7ad;font-size:15px}.gold-line{width:70px;height:1px;background:var(--gold);margin:18px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:linear-gradient(160deg,#171713,#0d0d0c);border:1px solid var(--line);overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:var(--gold)}.card-img{height:210px;background-size:cover;background-position:center;filter:saturate(.8)}.card-body{padding:22px}.card small{color:var(--gold);font-size:11px}.card h3{margin:8px 0;color:var(--gold2);font-size:19px;font-weight:500}.card p{color:var(--muted);font-size:13px;margin:0 0 12px}.more{font-size:12px;color:var(--gold2)}
+    .dark-band{background:#10100e;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .podcast{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.podcast-art{min-height:320px;background:linear-gradient(0deg,rgba(0,0,0,.4),rgba(0,0,0,.1)),url('https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid var(--line)}
+    .podcast h2{text-align:right}.podcast p{color:var(--muted)}
+    .pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);padding:7px 13px;color:#d8c69f;font-size:12px}
+    .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.article{padding:25px;border:1px solid var(--line);background:#10100e}.article .num{font:30px Georgia,serif;color:var(--gold);opacity:.8}.article h3{font-weight:500;color:var(--gold2);margin:8px 0}.article p{font-size:13px;color:var(--muted)}
+    .newsletter{background:linear-gradient(110deg,#17150f,#0c0c0b);border:1px solid var(--line);padding:42px;text-align:center}.newsletter p{color:var(--muted);font-size:14px}
+    footer{padding:55px 0 25px;border-top:1px solid var(--line);background:#070707}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footer-grid h3{color:var(--gold2);font-size:16px;font-weight:500}.footer-grid p,.footer-grid a{color:var(--muted);font-size:13px}.footer-links{display:grid;gap:7px}.copyright{border-top:1px solid var(--line);margin-top:35px;padding-top:18px;text-align:center;color:#777;font-size:11px}
+    @media(max-width:800px){.links{display:none;position:absolute;top:81px;right:0;left:0;background:#0b0b0a;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:12px}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:610px;background-position:58% center}.hero-content{padding:75px 0}.intro-grid,.podcast{grid-template-columns:1fr}.intro-photo{min-height:270px;order:2}.cards,.articles{grid-template-columns:1fr}.section{padding:65px 0}.footer-grid{grid-template-columns:1fr;gap:18px}.newsletter{padding:30px 20px}}
+    @media(min-width:801px) and (max-width:1050px){.links{gap:12px;font-size:12px}.cards,.articles{gap:12px}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="عطارکده برگ سبز">
+      <span class="brand-en">ATTARKADEH</span><span class="brand-fa">عطارکده برگ سبز</span>
+    </a>
+    <nav class="links" id="navlinks">
+      <a href="#home">خانه</a><a href="#about">درباره ما</a><a href="#encyclopedia">دانشنامه</a><a href="#podcast">پادکست</a><a href="#magazine">مجله سلامت</a><a href="#contact">ارتباط</a>
+    </nav>
+    <a class="nav-cta" href="#encyclopedia">ورود به دانشنامه</a>
+    <button class="menu" id="menuBtn" aria-label="باز کردن منو">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-content">
+    <span class="eyebrow">ATTARKADEH BARGE SABZ</span>
+    <h1>طبیعت در قلب <span>زندگی</span></h1>
+    <p>روایتی تازه از دنیای گیاهان، تندرستی و سبک زندگی آگاهانه؛ جایی برای شناخت بهتر طبیعت و انتخاب‌های سالم‌تر.</p>
+    <div class="hero-actions"><a class="btn" href="#encyclopedia">کشف دنیای برگ سبز</a><a class="btn-outline" href="#about">آشنایی با عطارکده</a></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap intro-grid">
+    <div class="intro-copy">
+      <span class="kicker">OUR PHILOSOPHY</span>
+      <h2>دانایی از دل طبیعت</h2><div class="gold-line"></div>
+      <p>عطارکده برگ سبز، فضایی برای آشنایی ساده و کاربردی با دنیای گیاهان دارویی، تغذیه، زیبایی و سبک زندگی سالم است.</p>
+      <p>ما تلاش می‌کنیم میان تجربه‌های ارزشمند طبیعت و دانش روز پلی آگاهانه بسازیم؛ با محتوایی روشن، قابل‌فهم و مسئولانه.</p>
+      <p>هدف ما تشویق به پرسشگری، شناخت بهتر و انتخاب آگاهانه است؛ نه جایگزین‌کردن توصیه‌های تخصصی پزشکی.</p>
+      <a class="more" href="#contact">بیشتر درباره ما ←</a>
+    </div>
+    <div class="intro-photo" role="img" aria-label="برگ‌های سبز در طبیعت"></div>
+  </div>
+</section>
+
+<section class="section dark-band" id="encyclopedia">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">HERBAL ENCYCLOPEDIA</span><h2>دانشنامه گیاهان دارویی</h2><p>با گیاهان شناخته‌شده، ویژگی‌ها، کاربردهای سنتی و نکات احتیاطی آن‌ها آشنا شوید.</p></div>
+    <div class="cards">
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>گیاهان دارویی</small><h3>زنجبیل</h3><p>نگاهی به پیشینه، ترکیبات شناخته‌شده و موارد احتیاط در مصرف زنجبیل.</p><a class="more" href="#contact">مطالعه به‌زودی ←</a></div></article>
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1599909533730-f9d5b6b5b3e4?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>گیاهان معطر</small><h3>نعناع</h3><p>آشنایی با گونه‌های نعناع و تفاوت گیاه با فرآورده‌های اسانسی آن.</p><a class="more" href="#contact">مطالعه به‌زودی ←</a></div></article>
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>آشنایی با طبیعت</small><h3>بابونه</h3><p>شناخت بابونه، کاربردهای رایج و نکاتی که پیش از استفاده باید بدانیم.</p><a class="more" href="#contact">مطالعه به‌زودی ←</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="podcast">
+  <div class="wrap podcast">
+    <div><span class="kicker">BARGE SABZ PODCAST</span><h2>پادکست برگ سبز</h2><p>داستان‌ها، گفت‌وگوها و روایت‌های شنیدنی درباره طبیعت، گیاهان دارویی، تغذیه و زندگی سالم؛ با زبانی ساده و نگاهی کنجکاو.</p><div class="pill-row"><span class="pill">روایت مستند</span><span class="pill">پرسش و پاسخ</span><span class="pill">افسانه یا واقعیت؟</span><span class="pill">راهنمای کاربردی</span></div><p><a class="btn" href="https://t.me/attarkadeh_barge_sabz" target="_blank" rel="noopener">دنبال‌کردن در تلگرام</a></p></div>
+    <div class="podcast-art" role="img" aria-label="فضای آرام برای شنیدن پادکست"></div>
+  </div>
+</section>
+
+<section class="section dark-band" id="magazine">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">GREEN LEAF JOURNAL</span><h2>مجله سلامت و سبک زندگی</h2><p>مطالبی برای انتخاب آگاهانه‌تر در زندگی روزمره.</p></div>
+    <div class="articles">
+      <article class="article"><span class="num">01</span><h3>تغذیه و تندرستی</h3><p>اصول تغذیه متعادل، شناخت مواد غذایی و عادت‌های مفید روزانه.</p></article>
+      <article class="article"><span class="num">02</span><h3>زیبایی و مراقبت</h3><p>نگاهی آگاهانه به مراقبت از پوست و مو و شناخت ترکیبات طبیعی.</p></article>
+      <article class="article"><span class="num">03</span><h3>زندگی آگاهانه</h3><p>ایده‌هایی ساده برای ارتباط بیشتر با طبیعت و سبک زندگی متعادل.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="newsletter"><span class="kicker">STAY CONNECTED</span><h2>همراه خانواده برگ سبز باشید</h2><p>برای دنبال‌کردن تازه‌ترین مطالب و محتوای عطارکده، ما را در شبکه‌های اجتماعی همراهی کنید.</p><div class="hero-actions" style="justify-content:center"><a class="btn" href="https://t.me/attarkadeh_barge_sabz" target="_blank" rel="noopener">کانال تلگرام</a><a class="btn-outline" href="https://www.tiktok.com/@attarkadeh.barge.sabz" target="_blank" rel="noopener">تیک‌تاک عطارکده</a></div></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><a class="brand" href="#home"><span class="brand-en">ATTARKADEH</span><span class="brand-fa">عطارکده برگ سبز</span></a><p>دانش طبیعت، تندرستی و زندگی آگاهانه.</p></div>
+      <div><h3>دسترسی سریع</h3><div class="footer-links"><a href="#about">درباره ما</a><a href="#encyclopedia">دانشنامه</a><a href="#podcast">پادکست</a><a href="#magazine">مجله سلامت</a></div></div>
+      <div><h3>شبکه‌های اجتماعی</h3><div class="footer-links"><a href="https://t.me/attarkadeh_barge_sabz" target="_blank" rel="noopener">تلگرام</a><a href="https://www.tiktok.com/@attarkadeh.barge.sabz" target="_blank" rel="noopener">تیک‌تاک</a></div></div>
+    </div>
+    <div class="copyright">© عطارکده برگ سبز — محتوای آموزشی جایگزین تشخیص و درمان پزشکی نیست.</div>
+  </div>
+</footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body>
+  </html>
